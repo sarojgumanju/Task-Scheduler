@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToDoList</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <header>
+        <h1>This is task manager.</h1>
+    </header>
+    
+    <main>
+        <div class="task-form">
+            <input type="text" id="task" placeholder="Enter task..,">
+            <select id="priority">
+                <option value="top">Top priority</option>
+                <option value="middle">Middle priority</option>
+                <option value="low">Low priority</option>
+            </select>
+            <input type="date" id="deadline">
+            <button id="add-task">Add task</button>
+        </div>
+        <div class="task-list" id="task-list">
+            <!-- task list will be shown here  -->
+        </div>
+        <script src="script.js"></script>
+    </main>
+</body>
+</html>
